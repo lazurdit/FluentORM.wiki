@@ -24,4 +24,4 @@ LazurdIT.FluentOrm is licensed under the MIT (With Attribution) License. For mor
 
 3. Start Coding with a fluent, intuitive API.
 
-Visit the [Getting Started Guide](https://github.com/lazurdit/FluentOrm) for detailed instructions and examples.
+Visit the [Getting Started Guide](https://github.com/lazurdit/FluentORM/wiki/Getting-Started) for detailed instructions and examples.
