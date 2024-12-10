@@ -1,3 +1,14 @@
-Welcome to the _**FluentORM**_ wiki!
+# Welcome to LazurdIT.FluentOrm 🎉  
 
-This page is under construction
+**FluentOrm** is your gateway to streamlined database interactions! Designed to simplify Object-Relational Mapping (ORM), FluentOrm offers a powerful, easy-to-use, and fluent interface that takes the complexity out of managing data. Whether you’re building a small application or a large-scale enterprise solution, FluentOrm has the tools to make your work efficient and enjoyable.
+
+---
+
+## 🚀 Key Features  
+
+- **Simplified ORM:** Say goodbye to boilerplate code and hello to intuitive database interactions.  
+- **Seamless CRUD Operations:** easily Create, Read, Update, and Delete records.  
+- **Multi-Database Support:** Flexibility to work with various database systems effortlessly.  
+- **Advanced Capabilities:** Support for transactions, lazy loading, and more.  
+- **Efficient Data Handling:** Optimized for performance and scalability.  
+
