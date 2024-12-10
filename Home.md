@@ -13,5 +13,15 @@ LazurdIT.FluentOrm is licensed under the MIT (With Attribution) License. For mor
 - **Seamless CRUD Operations:** easily Create, Read, Update, and Delete records.  
 - **Multi-Database Support:** Flexibility to work with various database systems effortlessly.  
 - **Advanced Capabilities:** Support for transactions, lazy loading, and more.  
-- **Efficient Data Handling:** Optimized for performance and scalability.  
 
+---
+## 🛠️ Get Started  
+
+1. **Install FluentOrm via NuGet:**  
+   ```shell
+   Install-Package LazurdIT.FluentOrm
+2. Configure Your Database Connection.
+
+3. Start Coding with a fluent, intuitive API.
+
+Visit the [Getting Started Guide](https://github.com/lazurdit/FluentOrm) for detailed instructions and examples.
