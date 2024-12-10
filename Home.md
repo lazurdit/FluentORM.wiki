@@ -3,7 +3,10 @@
 **FluentOrm** is your gateway to streamlined database interactions! Designed to simplify Object-Relational Mapping (ORM), FluentOrm offers a powerful, easy-to-use, and fluent interface that takes the complexity out of managing data. Whether you’re building a small application or a large-scale enterprise solution, FluentOrm has the tools to make your work efficient and enjoyable.
 
 ---
+## 📝 License
+LazurdIT.FluentOrm is licensed under the MIT (With Attribution) License. For more details, visit our repository: [FluentORM Repository](https://github.com/lazurdit/FluentOrm).
 
+---
 ## 🚀 Key Features  
 
 - **Simplified ORM:** Say goodbye to boilerplate code and hello to intuitive database interactions.  
