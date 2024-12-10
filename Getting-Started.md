@@ -17,8 +17,10 @@ Run the following command in your terminal:
 
 ```bash
 dotnet add package Lazurd.FluentORM
+```
 
 ###  NuGet Package Manager
 Run the following command in the Package Manager Console:
 ```bash
 Install-Package Lazurd.FluentORM
+```
