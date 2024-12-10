@@ -25,4 +25,4 @@ Run the following command in the Package Manager Console:
 Install-Package Lazurd.FluentORM
 ```
 
-To start setting up **FluentORM** in your project, follow the [Setup Guide](#how-to-set-up) for detailed instructions and examples.
+To start setting up **FluentORM** in your project, follow the [Setup Guide](https://github.com/lazurdit/FluentORM/wiki/Set-Up--Guide) for detailed instructions and examples.
