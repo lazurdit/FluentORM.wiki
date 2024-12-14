@@ -60,4 +60,4 @@ internal class Student : IFluentModel
 
 Once you’ve set up your repository and models, you’re ready to start interacting with the database using FluentORM’s API.  
 
-Visit the [FluentORM Documentation](https://github.com/lazurdit/FluentOrm) for detailed examples and advanced use cases.
+Visit the [FluentORM Documentation](https://github.com/lazurdit/FluentORM/wiki/Usage-Guide) for detailed examples and advanced use cases.
