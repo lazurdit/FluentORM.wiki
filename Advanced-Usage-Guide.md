@@ -12,7 +12,7 @@ In this example, we will perform a query with multiple conditions, including `Li
 ### Code Example:
 
 ```csharp
-public static void TestAggregate()
+public static void TestComplexQuery()
 {
     string connectionString = "Server=.;Database=StudentDB;Trusted_Connection=false; UID=sa;PWD=P@ssw0rd;";
 
@@ -157,6 +157,7 @@ Total Students: 150
 ```
 
 ---
+
 ## 4. **Joins in FluentOrm**
 
 Joins allow you to combine rows from two or more tables based on a related column. FluentOrm supports `INNER JOIN`, `LEFT JOIN`, and other join types to link data between tables.
@@ -255,53 +256,9 @@ Course: Science 101, Student Count: 25
 
 ---
 
-## 6. **Subqueries in FluentOrm**
+##
 
-Subqueries are queries nested within another query. They are useful when you need to perform complex filtering, aggregation, or selection based on results from another query.
+ Conclusion
 
-### Code Example:
-
-This example demonstrates a subquery to select students who are enrolled in a course with more than 20 students.
-
-```csharp
-public static void TestSubquery()
-{
-    string connectionString = "Server=.;Database=StudentDB;Trusted_Connection=false; UID=sa;PWD=P@ssw0rd;";
-
-    using var connection = new SqlConnection(connectionString);
-    connection.Open();
-
-    var studentRepository = new StudentRepository();
-    studentRepository.WithConnetion(connection);
-
-    var subQuery = studentRepository
-                    .Select()
-                    .Aggregate("COUNT(s.StudentId) as StudentCount")
-                    .GroupBy("c.CourseName")
-                    .Having("COUNT(s.StudentId) > 20");  // Subquery condition: Course has more than 20 students
-
-    var query = studentRepository
-                .Select()
-                .Where(m => m.In(f => f.CourseName, subQuery));  // Use the subquery in the WHERE clause
-
-    var result = query.Execute();
-
-    foreach (var student in result)
-    {
-        Console.WriteLine($"Student: {student.StudentName}, Course: {student.CourseName}");
-    }
-}
-```
-
-### Explanation:
-
-- **Subquery**: The inner query is selecting courses with more than 20 students using the `Having` clause.
-- **`In`**: The outer query filters the students by checking if their `CourseName` is part of the list of courses returned by the subquery.
-
-### Output:
-
-```
-Student: John Doe, Course: Math 101
-Student: Jane Doe, Course: Math 101
-...
+These examples demonstrate how to use FluentOrm for advanced querying, including filtering with `Like`, logical operators, aggregate functions, joins, and `Group By` clauses. FluentOrm offers an intuitive and flexible interface for handling complex queries, making it easier to manage SQL operations directly from C# code.
 ```
