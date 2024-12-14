@@ -1,4 +1,4 @@
-# FluentOrm Advanced Operations
+# FluentOrm Advanced Operations - Aggregates and Complex Queries
 
 This document provides detailed examples of using FluentOrm for complex queries involving conditions like `Like`, logical operators like `And`, and aggregate functions. The following examples demonstrate how to use FluentOrm to perform these operations in C#.
 
@@ -11,7 +11,7 @@ In this example, we will perform a query with multiple conditions, including `Li
 ### Code Example:
 
 ```csharp
-public static void TestComplexQuery()
+public static void TestAggregate()
 {
     string connectionString = "Server=.;Database=StudentDB;Trusted_Connection=false; UID=sa;PWD=P@ssw0rd;";
 
@@ -156,107 +156,18 @@ Total Students: 150
 
 ---
 
-## 4. **Joins in FluentOrm**
+## Key FluentOrm Features Explained
 
-Joins allow you to combine rows from two or more tables based on a related column. FluentOrm supports `INNER JOIN`, `LEFT JOIN`, and other join types to link data between tables.
+- **`Like`**: Used for pattern matching in string fields. It works similarly to SQL's `LIKE` clause and supports wildcards like `%` (any number of characters).
+  
+- **`And` and `Or`**: Logical operators that allow combining multiple conditions in a query. `And` requires all conditions to be true, while `Or` requires at least one condition to be true.
 
-### Code Example:
+- **`OrderBy`**: Allows sorting of query results by a specific field in ascending or descending order.
 
-This example demonstrates an `INNER JOIN` between `Students` and `Courses` tables to retrieve a list of students along with their enrolled course names.
-
-```csharp
-public static void TestJoin()
-{
-    string connectionString = "Server=.;Database=StudentDB;Trusted_Connection=false; UID=sa;PWD=P@ssw0rd;";
-
-    using var connection = new SqlConnection(connectionString);
-    connection.Open();
-
-    var studentRepository = new StudentRepository();
-    studentRepository.WithConnetion(connection);
-
-    var query = studentRepository
-                .Select()
-                .Join<Course>("INNER JOIN Courses c ON s.StudentId = c.StudentId")  // Perform INNER JOIN
-                .WithAlias("s")  // Alias for Students table
-                .WithAlias("c");  // Alias for Courses table
-
-    var result = query.Execute();
-
-    foreach (var student in result)
-    {
-        Console.WriteLine($"Student: {student.StudentName}, Course: {student.CourseName}");
-    }
-}
-```
-
-### Explanation:
-
-- **`Join`**: The `Join` method is used to specify the join condition. In this case, we're performing an `INNER JOIN` between the `Students` table (`s`) and the `Courses` table (`c`) based on the `StudentId`.
-- **`WithAlias`**: Specifies table aliases for shorthand referencing in the query.
-- **`INNER JOIN`**: This type of join returns rows that have matching values in both tables.
-
-### Output:
-
-```
-Student: John Doe, Course: Math 101
-Student: Jane Doe, Course: Science 101
-...
-```
+- **`Aggregate`**: Used to perform aggregate operations like `COUNT`, `SUM`, `AVG`, etc., in SQL queries.
 
 ---
 
-## 5. **Group By in FluentOrm**
+## Conclusion
 
-`Group By` is used to aggregate data based on one or more columns. It's commonly used with aggregate functions such as `COUNT`, `SUM`, `AVG`, etc.
-
-### Code Example:
-
-This example demonstrates using `Group By` to count the number of students per course.
-
-```csharp
-public static void TestGroupBy()
-{
-    string connectionString = "Server=.;Database=StudentDB;Trusted_Connection=false; UID=sa;PWD=P@ssw0rd;";
-
-    using var connection = new SqlConnection(connectionString);
-    connection.Open();
-
-    var studentRepository = new StudentRepository();
-    studentRepository.WithConnetion(connection);
-
-    var query = studentRepository
-                .Select()
-                .Aggregate("COUNT(s.StudentId) as StudentCount")  // Count the number of students
-                .GroupBy("c.CourseName");  // Group by CourseName
-
-    var result = query.Execute();
-
-    foreach (var record in result)
-    {
-        Console.WriteLine($"Course: {record.CourseName}, Student Count: {record.StudentCount}");
-    }
-}
-```
-
-### Explanation:
-
-- **`Aggregate("COUNT(s.StudentId) as StudentCount")`**: This line performs an aggregate function to count the number of students.
-- **`GroupBy("c.CourseName")`**: Groups the students by their course name so that we can calculate the student count for each course.
-
-### Output:
-
-```
-Course: Math 101, Student Count: 30
-Course: Science 101, Student Count: 25
-...
-```
-
----
-
-##
-
- Conclusion
-
-These examples demonstrate how to use FluentOrm for advanced querying, including filtering with `Like`, logical operators, aggregate functions, joins, and `Group By` clauses. FluentOrm offers an intuitive and flexible interface for handling complex queries, making it easier to manage SQL operations directly from C# code.
-```
+FluentOrm provides a powerful and fluent interface for building complex queries in C#. By using operations like `Like`, `And`, `Or`, and `Aggregate`, you can create flexible and efficient queries to interact with your database.
