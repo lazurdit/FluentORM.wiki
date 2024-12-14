@@ -185,6 +185,6 @@ These examples show how to use FluentOrm to perform basic CRUD operations in C#.
 ### Next Steps
 
 - Explore advanced operations such as **Bulk Inserts**, **Transactions**, and **Complex Queries** in FluentOrm.
-- For more advanced usage, refer to the [[Advanced Usage Guide](https://chatgpt.com/c/675dae14-38d4-800b-bf00-539b3ad3c8ed#)](#).
+- For more advanced usage, refer to the [[Advanced Usage Guide](https://github.com/lazurdit/FluentORM/wiki/Advanced-Usage-Guide)](#).
 
 ---
