@@ -188,13 +188,3 @@ These examples show how to use FluentOrm to perform basic CRUD operations in C#.
 - For more advanced usage, refer to the [[Advanced Usage Guide](https://chatgpt.com/c/675dae14-38d4-800b-bf00-539b3ad3c8ed#)](#).
 
 ---
-
-### How to Add This Page to Your Wiki:
-
-1. Navigate to the **Wiki** section of your GitHub repository.
-2. Create a new page and name it `samples.md`.
-3. Copy and paste the above content into the new page.
-4. Save the page.
-
-This will create a clear, step-by-step guide for users to follow and understand the CRUD operations using FluentOrm.
-```
