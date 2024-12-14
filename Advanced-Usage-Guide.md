@@ -1,4 +1,3 @@
-```markdown
 # FluentOrm Advanced Operations
 
 This document provides detailed examples of using FluentOrm for complex queries involving conditions like `Like`, logical operators like `And`, and aggregate functions. The following examples demonstrate how to use FluentOrm to perform these operations in C#.
@@ -59,7 +58,6 @@ public static void TestComplexQuery()
 Student Id: 45779, Name: StuTest4, Address: Amman 222555
 Student Id: 45800, Name: Student4, Address: Amman 222222
 ...
-```
 
 ---
 
