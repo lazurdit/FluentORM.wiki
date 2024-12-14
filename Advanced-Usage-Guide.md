@@ -1,4 +1,4 @@
-# FluentOrm Advanced Operations - Aggregates and Complex Queries
+# FluentOrm Advanced Operations
 
 This document provides detailed examples of using FluentOrm for complex queries involving conditions like `Like`, logical operators like `And`, and aggregate functions. The following examples demonstrate how to use FluentOrm to perform these operations in C#.
 
