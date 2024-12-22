@@ -19,7 +19,7 @@ public static void TestAggregate()
     connection.Open();
 
     var studentRepository = new StudentRepository();
-    studentRepository.WithConnetion(connection);
+    studentRepository.WithConnection(connection);
 
     var query = studentRepository
         .Select();  // Start the SELECT query
