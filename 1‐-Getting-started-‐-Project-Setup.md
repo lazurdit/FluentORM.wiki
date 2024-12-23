@@ -4,7 +4,7 @@
 
 Before using **FluentOrm**, ensure you have the following installed:  
 
-- **.NET SDK 6, 7, or 8**  
+- **.NET SDK 6, 7, 8 or 9**  
 - A properly configured database connection.  
 
 ---
