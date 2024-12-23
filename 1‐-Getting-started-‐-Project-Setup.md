@@ -27,12 +27,6 @@ Install-Package Lazurd.FluentORM
 
 To start setting up **FluentORM** in your project, follow the [Setup Guide](https://github.com/lazurdit/FluentORM/wiki/Set-Up--Guide) for detailed instructions and examples.
 
-# How to Set Up  
-
-Follow these steps to integrate **FluentORM** into your project seamlessly:  
-
----
-
 ## 2. Database Prerequisites  
 
 Ensure you have a working database setup and install the necessary drivers for your chosen database system.  
